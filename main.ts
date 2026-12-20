@@ -1,4 +1,4 @@
-// AURORA POST — entry program for the make.fun flight-game bounty
+// PATCHWORK SKIES — entry program for the make.fun flight-game bounty
 // best-flight-game-20261220-1200. The game itself is the static site under
 // game/ (canvas vector art, synthesized WebAudio, no network, no assets).
 // This program hands it in: it copies game/ and screenshots/ beside this
@@ -59,7 +59,7 @@ const caps: DossierCaps = {
 };
 try {
   writeFileSync(join(out, 'dossier.json'), buildDossier(out, caps));
-  console.log('AURORA POST handed in: game/, screenshots/ and dossier.json written.');
+  console.log('PATCHWORK SKIES handed in: game/, screenshots/ and dossier.json written.');
 } catch (err) {
   if (!(err instanceof DossierError)) throw err;
   console.error(refusalReport(out, 'game', caps, err));
