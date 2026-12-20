@@ -1,7 +1,7 @@
-// Procedural WebAudio for AURORA POST: engine drone, polar wind, ring chimes,
-// parcel whistle and landing thuds. No audio files, everything synthesized.
+// Procedural WebAudio for PATCHWORK SKIES: engine drone, noon breeze, ring
+// chimes, seed-sack whistle and landing thuds. No audio files, synthesized.
 
-export class PostAudio {
+export class CropAudio {
   constructor() {
     this.ctx = null;
     this.muted = false;
